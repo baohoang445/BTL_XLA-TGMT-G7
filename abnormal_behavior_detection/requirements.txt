@@ -1,0 +1,12 @@
+ultralytics
+opencv-python
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+torch
+torchvision
+torchaudio
+Pillow
+PyYAML

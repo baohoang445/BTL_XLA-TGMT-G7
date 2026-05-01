@@ -1,0 +1,43 @@
+# Virtual environment
+abnormal_behavior_detection/venv/
+**/venv/
+**/.venv/
+
+# Python cache
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Dataset
+abnormal_behavior_detection/data/raw/
+abnormal_behavior_detection/data/processed/
+
+# Outputs
+abnormal_behavior_detection/outputs/
+abnormal_behavior_detection/outputs/videos/
+abnormal_behavior_detection/outputs/frames/
+abnormal_behavior_detection/outputs/masks/
+abnormal_behavior_detection/outputs/charts/
+abnormal_behavior_detection/outputs/metrics/
+
+# Models
+abnormal_behavior_detection/models/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+runs/
+wandb/
+logs/
+*.log
